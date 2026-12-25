@@ -1,0 +1,18 @@
+name: darkeye
+version: 0.1.0
+manifest_version: 1
+description: Look up an email address or a domain in HaveIBeenRansom and Breach House, the two DarkEye products with a public API.
+author: juanmill4
+kind: standalone
+requires_hermes: ">=1.1.0"
+provides_tools:
+- darkeye_search
+optional_env:
+- name: HAVEIBEENRANSOM_API_KEY
+  description: HaveIBeenRansom API key. Leave it empty to skip this product.
+  url: https://haveibeenransom.com
+  secret: true
+- name: BREACH_HOUSE_API_KEY
+  description: Breach House API key. Leave it empty to skip this product.
+  url: https://breach.house
+  secret: true
